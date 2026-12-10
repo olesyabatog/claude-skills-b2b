@@ -1,8 +1,8 @@
 # claude-skills-b2b
 
-Small AI skills for people who do real B2B work: write to clients, decide on tools, roll AI out to a team, and need it to actually stick.
+Small AI skills for people who do real B2B work: find the right people, write to them, check what the AI wrote, and see what actually got answers.
 
-I'm Olesya Batog. I work on B2B growth and on how teams adopt AI in their daily work, across the Nordics, DACH and the rest of Europe. Everything here comes from things I needed myself, cleaned up so anyone can use them.
+I'm Olesya Batog. I build AI outbound and RevOps systems for B2B teams selling into Europe. Everything here comes from things I needed myself, cleaned up so anyone can use them.
 
 A new skill every week. Each folder has its own README with what it does and how to try it.
 

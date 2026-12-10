@@ -18,7 +18,7 @@ These are written as Claude skills (a folder with a `SKILL.md`), but the instruc
 
 ## Make it yours
 
-Every skill here is the lightweight version: general enough for any team. The versions I use in client work are tuned to the team's own data, voice, policies and tools. That tuning is where most of the value is. If you want to talk about it, find me at [olesyabatog.com](https://olesyabatog.com) or in the LinkedIn group [AI Adoption That Works](https://www.linkedin.com/groups/40624542/).
+Every skill here is the lightweight version: general enough for any team. The versions I use in client work are tuned to the team's own data, voice, policies and tools. That tuning is where most of the value is. If you want to talk about it, find me at [olesyabatog.com](https://olesyabatog.com) or in the LinkedIn group [AI Outbound That Works](https://www.linkedin.com/groups/40624542/).
 
 ## Credits
 
